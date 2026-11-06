@@ -12,8 +12,8 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: DefaultCompany
-  productName: convaiquick
+  companyName: DebateAI
+  productName: Debatequick
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -82,7 +82,7 @@ PlayerSettings:
   androidApplicationEntry: 2
   defaultIsNativeResolution: 1
   macRetinaSupport: 1
-  runInBackground: 0
+  runInBackground: 1
   muteOtherAudioSources: 0
   Prepare IOS For Recording: 0
   Force IOS Speakers When Recording: 0
@@ -831,7 +831,7 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Android: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
+    Android: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV;SHERPA_ONNX
     EmbeddedLinux: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
     GameCoreScarlett: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
     GameCoreXboxOne: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
@@ -842,12 +842,13 @@ PlayerSettings:
     PS4: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
     PS5: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
     QNX: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
-    Standalone: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
+    Server: SHERPA_ONNX
+    Standalone: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV;SHERPA_ONNX
     VisionOS: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
     WebGL: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
     Windows Store Apps: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
     XboxOne: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
-    iPhone: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
+    iPhone: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV;SHERPA_ONNX
     tvOS: CONVAI_URP_CONVERTER_INSTALLED;CT_PROC;CT_RTV
   additionalCompilerArguments: {}
   platformArchitecture: {}

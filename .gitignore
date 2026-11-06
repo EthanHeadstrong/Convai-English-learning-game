@@ -119,6 +119,7 @@ Build1.rar
 
 # Local assistant/editor state
 /.claude/
+/.superpowers/
 
 # Local Unity recovery and scratch scene copies
 /[Aa]ssets/_Recovery/
@@ -131,7 +132,10 @@ Build1.rar
 # Asset Store packages kept local for license/safety.
 /[Aa]ssets/3D Book/
 /[Aa]ssets/3D Book.meta
-/[Aa]ssets/Plugins/
+/[Aa]ssets/Plugins/*
+!/[Aa]ssets/Plugins/SherpaOnnx/
+!/[Aa]ssets/Plugins/SherpaOnnx/**
+!/[Aa]ssets/Plugins/SherpaOnnx.meta
 /[Aa]ssets/Plugins.meta
 /[Aa]ssets/Editor Default Resources/
 /[Aa]ssets/Editor Default Resources.meta
@@ -139,3 +143,8 @@ Build1.rar
 # Local service credentials should not be changed through commits.
 /[Aa]ssets/[Rr]esources/ConvaiAPIKey.asset
 /[Aa]ssets/[Rr]esources/ConvaiAPIKey.asset.meta
+
+# Generated locally for explicitly authorized internal Windows builds.
+# This asset contains live credentials and must never be committed.
+/[Aa]ssets/[Rr]esources/InternalTestApiCredentials.asset
+/[Aa]ssets/[Rr]esources/InternalTestApiCredentials.asset.meta
